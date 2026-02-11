@@ -1,0 +1,7 @@
+{
+  "name": "FamFinance - Family Budget Manager",
+  "description": "A secure, privacy-first family finance management dashboard for tracking income, expenses, and internal transfers across 4 family members.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
